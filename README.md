@@ -45,9 +45,9 @@ The NeoLink STM32 Interface Board is a versatile, compact development module int
 
 ## Hardware Design
 
-- **Schematics** – Available in `/hardware`
-- **PCB Layout** – Gerber and CAD files in `/hardware`
-- **Bill of Materials (BOM)** – Component list in `/hardware`
+- **Schematics**
+- **PCB Layout** 
+- **Bill of Materials (BOM)** 
 
 ## Applications
 
